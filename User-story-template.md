@@ -9,4 +9,4 @@ _link to any diagrams_
 ### Confirmation
 _the main acceptance test(s) go here, comments on the issue queue will register results of running the tests_
 
-[[User Stories]](_return to User Stories)
+Return to [[User Stories]]
