@@ -5,10 +5,11 @@ As a writer I can register as a user and work on my account and profile.
 See [this page](http://mashable.com/2011/06/09/user-registration-design/#view_as_one_page-gallery_box1461)
  for examples of beautiful, modern, minimalist registration pages.
 We can actually do convore one better, by putting the email as the first field and automatically populating the name field with the email name (in name@domain) which, although editable, will save many people time.
+ If Will opts to be included in the users directory, fields marked public will appear listed there along with his up and down votes (if public) and (published) texts. 
 
 ### Confirmation
 Will arrives at the site because a friend invited him and there is nothing more than a minimalist login/registration page inviting him to join the community. He fills in his email and a password (once, no confirmation, since it can be resent to his mail any time once it has been confirmed).
 
-Confirmation from the email takes Will to his profile page, where he can click to edit the various fields. If Will opts to be included in the users directory, fields marked public will appear listed there along with his up and down votes (if public) and (published) texts. 
+Confirmation from the email takes Will to his profile page, where he can click to edit the various fields, and mark which information should be made public should he opt to be included in the users directory.
 
                                                                 Return to [[User Stories]]
