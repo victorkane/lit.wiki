@@ -9,6 +9,6 @@ We can actually do convore one better, by putting the email as the first field a
 ### Confirmation
 Will arrives at the site because a friend invited him and there is nothing more than a minimalist login/registration page inviting him to join the community. He fills in his email and a password (once, no confirmation, since it can be resent to his mail any time once it has been confirmed).
 
-Confirmation from the email takes Will to his profile page, where he can click to edit the various fields. If Will opts to be included in the users directory, his likes (if public) and (published) texts will be listed. 
+Confirmation from the email takes Will to his profile page, where he can click to edit the various fields. If Will opts to be included in the users directory, his up and down votes (if public) and (published) texts will be listed. 
 
                                                                 Return to [[User Stories]]
