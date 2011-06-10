@@ -7,6 +7,18 @@ _the current state of analysis and design goes here_
 _link to any diagrams on picasa web, etc._ 
 
 ## Confirmation
-Will registers on the site and fills out some of his profile info, then logs out. He soon logs in again, but although he gains access to his profile page, he finds he cannot edit it. There is a message telling Will to verify his email by clicking on the link sent to the email he specified upon registering, or by entering the registration code into a temporary field appearing next to the message. Will logs into his mail and copies the registration code, then pastes that into the temporary field. Upon success, he finds his profile editable again (alternatively he could have clicked on the link sent to him in his registration email).
+Will registers on the site and fills out some of his profile info, then logs out. 
+
+He soon logs in again, but although he gains access to his profile page, he finds he cannot edit it. There is a message telling Will to verify his email by clicking on the link sent to the email he specified upon registering, or by entering the registration code found in that mail into a temporary field appearing next to the message.
+
+Will accesses his mail and copies the registration code, then pastes that into the temporary field. Upon success, he finds his profile editable again (alternatively he could have clicked on the link sent to him in his registration email).
+
+There is a link on his profile page when he is logged in, saying "You haven't entered any texts yet. Click here to create your first text."
+
+Will clicks on the link and creates his first text, much as he would a blog post. There is a title, a textarea for the text itself, as well as a tagging system to create and apply tags (i.e. flash fiction, micro-story, haiku, poem) to the text.
+
+Will enters a title and text body (title is optional, if empty it is taken from the first so many characters of the text body field) and clicks on the Save button. He then sees the text listed on his profile page when he is logged in, in a table with his other texts. There are columns containing action items like Edit, Publish, Delete, and share.
+
+Will clicks on Publish, then notices the text is published on the front page of the blog even though he is logged out.
 
                                                                 Return to [[User Stories]]
