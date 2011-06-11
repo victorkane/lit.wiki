@@ -24,3 +24,5 @@
 [[As a fan I can notify friends of mine so that they may participate]]
 
 [[As a fan I can "seed" a writer's creativity with suggestions]]
+
+### Go to [Prioritization of User Stories](/victorkane/lit/issues/2)
