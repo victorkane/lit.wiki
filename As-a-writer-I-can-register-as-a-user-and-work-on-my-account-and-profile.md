@@ -2,6 +2,8 @@
 As a writer I can register as a user and work on my account and profile.
 
 ## Conversation
+Go to [Implementation issue](/victorkane/lit/issues/6)
+
 See [this page](http://mashable.com/2011/06/09/user-registration-design/#view_as_one_page-gallery_box1461)
  for examples of beautiful, modern, minimalist registration pages.
 
