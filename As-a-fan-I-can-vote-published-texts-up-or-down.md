@@ -1,5 +1,5 @@
 ## Card                                                                                                
-As a fan i can vote published texts up or down so that they earn points and are accessible on my personal page                                                                       
+As a fan I can vote published texts up or down and leave a written comment so that they earn or lose points and get credit or blame and are accessible on my personal page, and in order to express myself in the community without actually writing any texts.                                                                        
                                                                                                        
 ## Conversation                                                                                        
 _the current state of analysis and design goes here_                                                   
