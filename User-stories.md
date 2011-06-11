@@ -16,8 +16,6 @@
 
 [[As a writer I can work on my texts]]
 
-[[As a writer I can manage the publication of text versions]]
-
 ### Role: fan
 [[As a fan I can follow a writer]]
 
