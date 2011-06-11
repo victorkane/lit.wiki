@@ -19,6 +19,6 @@ Will clicks on the link and creates his first text, much as he would a blog post
 
 Will enters a title and text body (title is optional, if empty it is taken from the first so many characters of the text body field) and clicks on the Save button. He then sees the text listed on his profile page when he is logged in, in a table with his other texts. There are columns containing action items like Edit, Publish, Delete, and share.
 
-Will clicks on Publish, then notices the text is published on the front page of the blog even though he is logged out.
+Will clicks on Publish, then notices the text is published on the front page activity stream even though he is logged out.
 
                                                                 Return to [[User Stories]]
