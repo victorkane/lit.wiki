@@ -12,6 +12,6 @@ If Will opts to be included in the users directory, fields marked public will ap
 ## Confirmation
 Will arrives at the site because a friend invited him and there is nothing more than a minimalist login/registration page inviting him to join the community. He fills in his email and a password (once, no confirmation, since it can be resent to his mail any time once it has been confirmed).
 
-Confirmation from the email takes Will to his profile page, where he can click to edit the various fields, and mark which information should be made public should he opt to be included in the users directory.
+Confirmation from the email takes Will to his profile page, where he can click to edit the various fields, and mark which information should be made public should he opt to be included in the users directory and home page activity stream.
 
                                                                 Return to [[User Stories]]
