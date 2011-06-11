@@ -4,9 +4,6 @@ As a writer I can register as a user and work on my account and profile.
 ## Conversation
 Go to [Implementation issue](/victorkane/lit/issues/6)
 
-See [this page](http://mashable.com/2011/06/09/user-registration-design/#view_as_one_page-gallery_box1461)
- for examples of beautiful, modern, minimalist registration pages.
-
 The home page title is: Flash Fiction Slam-Dance
 
 _A cloud app arena based on lit.js in which flash fiction authors slam-dance to fame, pushed onto the dance floor by their followers, who also feed them tid-bits to work on._
@@ -15,6 +12,9 @@ Flash fiction reference:
 
 * http://en.wikipedia.org/wiki/Flash_fiction
 * http://flashfictionblog.blogspot.com/ 
+
+See [this page](http://mashable.com/2011/06/09/user-registration-design/#view_as_one_page-gallery_box1461)
+ for examples of beautiful, modern, minimalist registration pages.
 
 We can actually do convore one better, by putting the email as the first field and automatically populating the name field with the email name (in name@domain) which, although editable, will save many people time.
 
