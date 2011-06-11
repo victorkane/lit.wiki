@@ -3,6 +3,7 @@ As a fan I can follow a writer I see on the home page public activity stream, in
 
 ## Conversation
 Go to [Implementation issue](/victorkane/lit/issues/8)
+
 There is a live update public activity stream on the home page (one page app), with tag filters, and a private activity stream, which forms part of a live update on the user's personal page.
 
 ## Confirmation
