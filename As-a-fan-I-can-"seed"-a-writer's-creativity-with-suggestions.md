@@ -2,7 +2,7 @@
 As a fan I can "seed" a writer's creativity by suggesting a list of key words upon which to start their text.
                                                                                                        
 ## Conversation                                                                                        
-_the current state of analysis and design goes here_                                                   
+Go to [Implementation issue](/victorkane/lit/issues/11)                                                  
                                                                                                        
 _link to any diagrams on picasa web, etc._                                                             
                                                                                                        
