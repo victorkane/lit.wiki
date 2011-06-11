@@ -12,6 +12,7 @@ The home page title is: Flash Fiction Slam-Dance
 _A cloud app arena based on lit.js in which flash fiction authors slam-dance to fame, pushed onto the dance floor by their followers, who also feed them tid-bits to work on._
 
 Flash fiction reference:
+
 * http://en.wikipedia.org/wiki/Flash_fiction
 * http://flashfictionblog.blogspot.com/ 
 
