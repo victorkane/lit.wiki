@@ -14,4 +14,4 @@ Roles and User Stories -> Prioritization into Issues Milestones -> Grab a User S
 
 Issues filters and color coded labels, plus the built in issue milestones and open/closed issue status, do the job of rustic kanban board.
 
-When the user story as an issue/task is work in progress, the first thing is that in the first comment, the nouns and verbs from the linked user story wiki page are listed, as a first "user story realization" analysis and design step.
+When the user story as an issue/task is work in progress, the first thing is that in the User story Conversation section, the nouns and verbs from the current text are listed, as a first "user story realization" analysis and design step.
