@@ -2,7 +2,7 @@
 As a writer i can work on my texts from my profile page once I am a registered user and logged in after having verified email address.
 
 ## Conversation
-_the current state of analysis and design goes here_
+Go to [Implementation issue](/victorkane/lit/issues/7)
 
 _link to any diagrams on picasa web, etc._ 
 
