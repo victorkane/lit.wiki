@@ -2,7 +2,7 @@
 As a fan i can notify friends of mine via email and/or social network sites so that they may participate
                                                                                                        
 ## Conversation   
-Go to [Implementation issue]()
+Go to [Implementation issue](/victorkane/lit/issues/10)
                                                                                      
 _the current state of analysis and design goes here_                                                   
                                                                                                        
