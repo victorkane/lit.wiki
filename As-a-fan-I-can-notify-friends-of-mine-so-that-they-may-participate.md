@@ -1,7 +1,9 @@
 ## Card                                                                                                
 As a fan i can notify friends of mine via email and/or social network sites so that they may participate
                                                                                                        
-## Conversation                                                                                        
+## Conversation   
+Go to [Implementation issue]()
+                                                                                     
 _the current state of analysis and design goes here_                                                   
                                                                                                        
 _link to any diagrams on picasa web, etc._                                                             
