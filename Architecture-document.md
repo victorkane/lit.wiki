@@ -2,7 +2,7 @@
 This document is "superfluous" in the sense that the only documentation should be the running code itself in source and the acceptance tests (conversation section of each user story, and in the issue queue). However, it is sometimes useful to document decisions made in the course of project development, and this document strives to capture that.
 
 ## Frameworks
-Initially at least we are going with [node](http://nodejs.org) only, without using express or grasshopper, etc., doing all the routing, etc., using custom modules.
+Although initially we were going with [node](http://nodejs.org) only, without using express or grasshopper, etc., doing all the routing, etc., using custom modules, the decision was made to adopt the healthy principle of code re-use, standing on connect and express. That way we have community standard methods for auth, and many other things.
 
 ## Front end
 In terms of the front end, we must use a template engine. I am loath to use jade since I want designers to be able to work on this from their end, and they work with HTML. So I would prefer to use something like the vim zencode plugin and then use something like phptemplate or smarty or wicket. Decision not made yet. Set up as task. 
