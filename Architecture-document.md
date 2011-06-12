@@ -29,6 +29,8 @@ express@2.3.11 ./node_modules/express
   * https://github.com/victorkane/lit/commit/8b59b3983d25f50058d7e8260ec68c72c152238f
 * I then merged in the express blog example to serve as functional scaffolding
 
+From here on in, it's user story realization into analysis and design artifacts (see [[User Stories]].
+
 ## Frameworks
 Although initially we were going with [node](http://nodejs.org) only, without using express or grasshopper, etc., doing all the routing, etc., using custom modules, the decision was made to adopt the healthy principle of code re-use, standing on connect and express. That way we have community standard methods for auth, and many other things.
 
