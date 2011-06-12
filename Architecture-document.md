@@ -12,6 +12,7 @@ bash-3.2$ express --version
 bash-3.2$ express source
 ````
 
+* Commit
   * https://github.com/victorkane/lit/commit/88921dc452f9b138fda36dd9ce412a7df5912194
 * In my working copy root I ran `npm install` to install all dependencies into `node_modules` directory.
 
