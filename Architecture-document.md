@@ -6,6 +6,8 @@ Although initially we were going with [node](http://nodejs.org) only, without us
 
 See [[Express quick start]].
 
+In general, when searching for packages, see Joyent's Wiki: https://github.com/joyent/node/wiki/modules
+
 ## Front end
 In terms of the front end, we must use a template engine. I am loath to use jade since I want designers to be able to work on this from their end, and they work with HTML. So I would prefer to use something like the vim zencode plugin and then use something like phptemplate or smarty or wicket. Decision not made yet. Set up as task. 
 
