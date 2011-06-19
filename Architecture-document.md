@@ -5,10 +5,10 @@ This document is "superfluous" in the sense that the only documentation should b
 
 ## [[Frameworks]]
 
-## Front end
-In terms of the front end, we must use a template engine. I am loath to use jade since I want designers to be able to work on this from their end, and they work with HTML. So I would prefer to use something like the vim zencode plugin and then use something like phptemplate or smarty or wicket. Decision not made yet. Set up as task. 
+## [[Front end]]
 
-## Process (not really arch (should be config mgmnt) but one superfluous document is enough)
+## [[Process]] 
+(not really arch (should be config mgmnt) but one superfluous document is enough)
 An agile approach, aiming to make the github repo be a self-documenting center for the project, based on Source, Issues and Wiki. Source and Wiki are repos. Issues can be backed up, cloned to another project, etc., via the [GitHub API](http://develop.github.com/).
 
 Roles and User Stories -> Prioritization into Issues Milestones -> Grab a User Story -> "Realization" (Analysis & Design) -> Main Acceptance Test versioned in the wiki, results in Issues (color coded for testing and associated with Milestones).
