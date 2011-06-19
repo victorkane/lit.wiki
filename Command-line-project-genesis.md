@@ -1,3 +1,7 @@
+## See [[Express quick start]] to get Express up and running on your system
+
+## Project genesis 
+
 * Executed express from parent directory to get basic scaffold
 
 ````
