@@ -19,6 +19,11 @@ and something like this on 64-bit operating systems:
 See my blog post on the subject: [Setting up Cloud App Server with CouchDB, Node.js and Express on Ubuntu 10.04 LTS Part I](http://awebfactory.com.ar/node/467).
 
 ### Installation of MongoDB
+
+One simple solution, especially for production sites, would be to install the existing packages for Ubuntu/Debian or Fedora/CentOS, for example see http://www.mongodb.org/display/DOCS/Ubuntu+and+Debian+packages
+
+However, here we just want to install a quick Linux binary to test things out.
+
 Go to the [MongoDB Downloads page](http://www.mongodb.org/downloads) and obtain the latest release for your system. In our case, on a linode Ubuntu 10.4 LTS, with release 1.8.2, we did the following:
 
 ````
