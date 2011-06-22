@@ -19,4 +19,32 @@ and something like this on 64-bit operating systems:
 See my blog post on the subject: [Setting up Cloud App Server with CouchDB, Node.js and Express on Ubuntu 10.04 LTS Part I](http://awebfactory.com.ar/node/467).
 
 ### Installation of MongoDB
-On 
+Go to the [MongoDB Downloads page](http://www.mongodb.org/downloads) and obtain the latest release for your system. In our case, on a linode Ubuntu 10.4 LTS, with release 1.8.2, we did the following:
+
+````
+# cd /usr/local/download
+# wget http://fastdl.mongodb.org/linux/mongodb-linux-i686-1.8.2.tgz
+# cd /usr/local
+# tar xvzf downloads/mongodb-linux-i686-1.8.2.tgz
+# ln -s mongodb-linux-i686-1.8.2/ mongodb
+````
+
+Now we could just follow directions on the [Mongo Quickstart Unix page](http://www.mongodb.org/display/DOCS/Quickstart+Unix), but let's organize ourselves a little bit. We want to put the data into a given directory of our choosing, and also set up the log file location.
+
+So we make provision for the database and log file location, and create a config file in /usr/local/etc and specify our own configuration:
+````
+# mkdir /var/log/mongodb
+# cd /usr/local/mongodb
+# mkdir -p data/db
+# mkdir etc
+# vim /usr/local/etc/mongodb.conf
+# cat /usr/local/etc/mongodb.conf 
+dbpath = /usr/local/mongodb/data/db
+logpath = /var/log/mongodb/output.log
+bind_ip = 127.0.0.1
+````
+
+Just to see if it's working, we can start it up like this, specifying our own configuration file
+
+    # /usr/local/mongodb/bin/mongod --config /usr/local/mongodb/etc/mongodb.conf
+
