@@ -57,6 +57,8 @@ Just to see if it's working, we can start it up like this, specifying our own co
 all output going to: /var/log/mongodb/output.log
 ````
 
+You can tuck this inside a command like `/usr/local/bin/startmongo` but it will have to be run via sudo if the user is not `root`.
+
 In another terminal, we do:
 
 ````
