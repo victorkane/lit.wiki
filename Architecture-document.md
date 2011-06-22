@@ -7,7 +7,7 @@ This document is "superfluous" in the sense that the only documentation should b
 
 ## [[Front end]]
 
-## [[MongoDB / CouchDB]]
+## [[MongoDB - CouchDB]]
 
 ## [[Process]] 
 
