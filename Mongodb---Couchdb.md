@@ -15,10 +15,10 @@ and something like this on 64-bit operating systems:
 
     Darwin Victor-Kanes-MacBook-Pro.local 10.7.4 Darwin Kernel Version 10.7.4: Mon Apr 18 21:24:17 PDT 2011; root:xnu-1504.14.12~3/RELEASE_X86_64 x86_64
 
-### Installation of CouchDB
+## Installation of CouchDB
 See my blog post on the subject: [Setting up Cloud App Server with CouchDB, Node.js and Express on Ubuntu 10.04 LTS Part I](http://awebfactory.com.ar/node/467).
 
-### Installation of MongoDB
+## Installation of MongoDB
 
 One simple solution, especially for production sites, would be to install the existing packages for Ubuntu/Debian or Fedora/CentOS, for example see http://www.mongodb.org/display/DOCS/Ubuntu+and+Debian+packages
 
