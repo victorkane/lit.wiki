@@ -47,5 +47,34 @@ bind_ip = 127.0.0.1
 
 Just to see if it's working, we can start it up like this, specifying our own configuration file
 
-    # /usr/local/mongodb/bin/mongod --config /usr/local/mongodb/etc/mongodb.conf
+````
+# /usr/local/mongodb/bin/mongod --config /usr/local/mongodb/etc/mongodb.conf
+all output going to: /var/log/mongodb/output.log
+````
 
+In another terminal, we do:
+
+````
+# /usr/local/mongodb/bin/mongo
+MongoDB shell version: 1.8.1
+connecting to: test
+> db.foo.save( { a : 1 } )
+> db.foo.find()
+{ "_id" : ObjectId("4dc0af75bca176fd02601f8a"), "a" : 1 }
+> exit
+bye
+````
+
+It's working! MongoDB is up and running.
+
+Check out log contents:
+
+    # cat /var/log/mongodb/output.log
+
+There you can confirm that the default listening port is 27017:
+
+    http://www.mongodb.org/display/DOCS/Starting+and+Stopping+Mongo
+
+As the quickstart guide says, "Once you have MongoDB installed and running, head over to the [Tutorial](http://www.mongodb.org/display/DOCS/Tutorial)"
+
+Also see http://www.mongodb.org/display/DOCS/Starting+and+Stopping+Mongo 
