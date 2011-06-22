@@ -32,6 +32,7 @@ Go to the [MongoDB Downloads page](http://www.mongodb.org/downloads) and obtain 
 Now we could just follow directions on the [Mongo Quickstart Unix page](http://www.mongodb.org/display/DOCS/Quickstart+Unix), but let's organize ourselves a little bit. We want to put the data into a given directory of our choosing, and also set up the log file location.
 
 So we make provision for the database and log file location, and create a config file in /usr/local/etc and specify our own configuration:
+
 ````
 # mkdir /var/log/mongodb
 # cd /usr/local/mongodb
