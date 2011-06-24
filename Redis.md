@@ -1,3 +1,5 @@
+## [Redis](http://redis.io/)
+
 ## Session support
 https://github.com/visionmedia/connect-redis
 
