@@ -1,5 +1,8 @@
 ## Simple md5 + salt
-On the basis of the current express auth example
+
+* On the basis of the current express auth example
+* On the basis of the session example
+* On the basis of the session example implemented with Redis via connect-redis
 
 ## everyauth
 https://github.com/bnoguchi/everyauth
@@ -7,3 +10,8 @@ https://github.com/bnoguchi/everyauth
 Authentication and authorization (password, facebook, & more) for your node.js Connect and Express apps.
 
 This alternative is brand-new but offers undeniable advantages.
+
+## Directly with couchdb
+
+* Cool example: http://www.bytemuse.com/2011/06/getting-started-with-node-js-express-and-couchdb/
+* Simple example: http://artem.co.vu/nodejs-authentication-with-couchdb-and-expres
