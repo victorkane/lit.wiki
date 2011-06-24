@@ -9,6 +9,8 @@ This document is "superfluous" in the sense that the only documentation should b
 
 ## [[MongoDB - CouchDB]]
 
+## [[Redis]]
+
 ## [[Auth]]
 
 ## [[Process]] 
