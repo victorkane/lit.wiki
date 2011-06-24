@@ -36,8 +36,8 @@ Victor-Kanes-MacBook-Pro:~ victorkane$
 * http://blog.carbonfive.com/2011/06/14/instagram-realtime-demo-with-node-js-redis-and-web-sockets/
 * [Redis pooling for nodejs](http://www.tokumine.com/2011/06/12/364/)
 
-## Session support
+## Express Session support
 https://github.com/visionmedia/connect-redis
 
-## Redis client
+## Node.js Redis client
 Recommended now: https://github.com/mranney/node_redis
