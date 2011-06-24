@@ -35,6 +35,12 @@ Or start manually with:
     couchdb
 ==> Summary
 /usr/local/Cellar/couchdb/1.0.2: 282 files, 2.5M, built in 23 seconds
+
+$ couchdb
+Apache CouchDB 1.0.2 (LogLevel=info) is starting.
+Apache CouchDB has started. Time to relax.
+[info] [<0.31.0>] Apache CouchDB has started on http://127.0.0.1:5984/
+[info] [<0.103.0>] 127.0.0.1 - - 'GET' /_utils 301
 ````
 
 ### Ubuntu
