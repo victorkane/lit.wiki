@@ -9,6 +9,8 @@ This document is "superfluous" in the sense that the only documentation should b
 
 ## [[MongoDB - CouchDB]]
 
+## [[Auth]]
+
 ## [[Process]] 
 
 (not really arch (should be config mgmnt) but one superfluous document is enough)
