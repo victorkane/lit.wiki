@@ -19,7 +19,7 @@ Flash fiction reference:
 * http://flashfictionblog.blogspot.com/ 
 
 ### Registration
-See [[CouchDB based authentication for Express]]
+See [[CouchDB based authentication for Express]] and [[Auth]]
 
 See [this page](http://mashable.com/2011/06/09/user-registration-design/#view_as_one_page-gallery_box1461)
  for examples of beautiful, modern, minimalist registration pages.
