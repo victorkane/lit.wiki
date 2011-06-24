@@ -1,5 +1,11 @@
 ## [Redis](http://redis.io/)
-Of possible interest:
+
+** Installation
+
+* Mac: `$ brew install redis`
+* [Ubuntu 10.04 Lucid](http://library.linode.com/databases/redis/ubuntu-10.04-lucid)
+
+** Of possible interest:
 
 * http://blog.carbonfive.com/2011/06/14/instagram-realtime-demo-with-node-js-redis-and-web-sockets/
 * [Redis pooling for nodejs](http://www.tokumine.com/2011/06/12/364/)
