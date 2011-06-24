@@ -13,5 +13,6 @@ This alternative is brand-new but offers undeniable advantages.
 
 ## Directly with couchdb
 
+* Go to [[Couchdb based authentication for express]]
 * Cool example: http://www.bytemuse.com/2011/06/getting-started-with-node-js-express-and-couchdb/
 * Simple example: http://artem.co.vu/nodejs-authentication-with-couchdb-and-expres
