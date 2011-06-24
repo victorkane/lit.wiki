@@ -21,6 +21,8 @@ Flash fiction reference:
 ### Registration
 See [[CouchDB based authentication for Express]] and [[Auth]]
 
+**Conclusion**: [Use connect-couchdb](https://github.com/ryankirkman/connect-couchdb) in connection with express examples like auth and sessions, but using connect-couchdb instead of connect memory or connect-redis.
+
 See [this page](http://mashable.com/2011/06/09/user-registration-design/#view_as_one_page-gallery_box1461)
  for examples of beautiful, modern, minimalist registration pages.
 
