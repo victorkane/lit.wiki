@@ -11,6 +11,15 @@ _link to any diagrams on picasa web, etc._
 ## Confirmation
 _the main acceptance test(s) go here, comments on the issue queue will register results of running the tests_
 
-See results [place date here]()
+### Acceptance Test 01
+
+#### Preconditions
+
+#### Steps
+
+#### Observation Point/Expected Results
+
+### Results AT01
+See results [place date here](place link to issue queue here)
 
                                                                 Return to [[User Stories]]
