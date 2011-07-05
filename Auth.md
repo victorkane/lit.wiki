@@ -11,6 +11,9 @@ Authentication and authorization (password, facebook, & more) for your node.js C
 
 This alternative is brand-new but offers undeniable advantages.
 
+## connect-auth
+https://github.com/ciaranj/connect-auth
+
 ## Directly with couchdb
 
 * Go to [[Couchdb based authentication for express]]
