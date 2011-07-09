@@ -4,6 +4,11 @@ As a writer i can work on my texts from my profile page once I am a registered u
 ## Conversation
 Go to [Implementation issue](/victorkane/lit/issues/7)
 
+### Initial implementation
+We are doing an initial version of this in the first sprint as the first user story to implement just to get the ball rolling on the texts since I need something going on in order to implement [[As a writer I can register as a user and work on my account and profile]].
+
+Similar to a blog, we have simple CRUD of texts, and all texts promoted to a /textstream route. The / home page is a simple splash screen and logon. When you are registered and go "home" you actually go to the /textstream route.
+
 _link to any diagrams on picasa web, etc._ 
 
 ## Confirmation
