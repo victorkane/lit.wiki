@@ -4,16 +4,25 @@ For the very initial [[As a writer i can work on my texts]] we wanted simple use
 
 ![lit screens](https://lh4.googleusercontent.com/-12gaTPmfxAM/Thmf-Q1Z6sI/AAAAAAAAAXk/wpQqYYEQ3PA/2011-07-10%25252009.47.56.jpg)
 
-To set up simple CRUD of texts and /textstream, we need to follow this plan:
+An outline of the screens:
+
+* /  (login/join/splash)
+  * /textview (on successful login)
+    * /text/:id
+      * /text/:id/edit
+      * /user/:id
+        * /user/:id/edit
+        * /text/:id/edit
+        * /text/new
+  * /join
+
+Analysis & Design
 
 * biz objects
   * user
     * session (express example)
   * text
-* nav stubs
-  * home page /
-  * /user
-  * /textstream
+  * textview (list of texts)
 
 In this initial implementation we based ourselves on 3 express examples, just as a first KISS
   
@@ -21,3 +30,4 @@ In this initial implementation we based ourselves on 3 express examples, just as
   * session
 * route-separation
 
+**See commits for incremental implementation**
