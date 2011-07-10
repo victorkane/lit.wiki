@@ -2,6 +2,7 @@
 
 For the very initial [[As a writer i can work on my texts]] we wanted simple user actor text object CRUD functionality with content shunted to a simple auth protected /textstream, as dealt with in [User Story issue #7](/victorkane/lit/issues/7).
 
+##Screens
 ![lit screens](https://lh4.googleusercontent.com/-12gaTPmfxAM/Thmf-Q1Z6sI/AAAAAAAAAXk/wpQqYYEQ3PA/2011-07-10%25252009.47.56.jpg)
 
 An outline of the screens:
@@ -16,7 +17,7 @@ An outline of the screens:
         * /text/new
   * /join
 
-Analysis & Design
+##Analysis & Design
 
 * biz objects
   * user
