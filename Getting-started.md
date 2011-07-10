@@ -25,10 +25,12 @@ An outline of the screens:
   * text
   * textview (list of texts)
 
-In this initial implementation we based ourselves on 3 express examples, just as a first KISS
+In this initial implementation we thought to base ourselves on 3 express examples, just as a first KISS
   
 * auth
   * session
 * route-separation
+
+But the **express blog example** is much better!!! So we move onto that!
 
 **See commits for incremental implementation**
