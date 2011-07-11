@@ -25,6 +25,7 @@ An outline of the screens:
   * text
   * textview (list of texts)
 
+## Architecture
 In this initial implementation we thought to base ourselves on 3 express examples, just as a first KISS
   
 * auth
@@ -33,4 +34,7 @@ In this initial implementation we thought to base ourselves on 3 express example
 
 But the **express blog example** is much better!!! So we move onto that!
 
+![lit arch](https://lh5.googleusercontent.com/-IRA7wKwd0kE/ThrY3EeSXOI/AAAAAAAAAXs/9G3Fa46cWpk/s800/2011-07-11%25252008.03.42.jpg)
+
+##Implementation
 **See commits for incremental implementation**
