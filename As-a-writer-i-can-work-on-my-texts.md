@@ -9,9 +9,10 @@ We are doing an initial version of this in the first sprint as the first user st
 
 Similar to a blog, we have simple CRUD of texts, and all texts promoted to a /textstream route. The / home page is a simple splash screen and logon followed by a list of public texts. When you are registered and go "home" you actually go to the /textstream route, which is a list of public + reg user shared texts. Progress, implementation details at [Implementation issue](/victorkane/lit/issues/7). Sitemap at [[Getting started]].
 
-Now working on: navigation and stubs
-Next up: user profiles
-Next up: auth based on auth express example
+* Now working on: primary menu
+  * menu partial called with menu array passed down in each route rendering 
+* Next up: user profiles
+* Next up: auth based on auth express example
 
 ## Confirmation
 Will registers on the site and fills out some of his profile info, then logs out. 
