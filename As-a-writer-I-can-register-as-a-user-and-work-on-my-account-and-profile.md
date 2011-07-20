@@ -4,6 +4,9 @@ As a writer I can register as a user and work on my account and profile.
 ## Conversation
 Go to [Implementation issue](/victorkane/lit/issues/6)
 
+**20 Jul 2011** Let's get the user CRUD going based on CouchDB, when ready hook into authentication (user.js) 
+
+
 ### Banner
 The home page banner alternates between several tag based options: 
 
@@ -21,7 +24,8 @@ Flash fiction reference:
 ### Registration
 See [[CouchDB based authentication for Express]] and [[Auth]]
 
-**Conclusion**: [Use connect-couchdb](https://github.com/ryankirkman/connect-couchdb) in connection with express examples like auth and sessions, but using connect-couchdb instead of connect memory or connect-redis.
+**Latest conclusion**: Using something simpler based on user module based on express auth example; can be connected to a user model with couchdb persistence.
+**First Conclusion**: [Use connect-couchdb](https://github.com/ryankirkman/connect-couchdb) in connection with express examples like auth and sessions, but using connect-couchdb instead of connect memory or connect-redis.
 
 See [this page](http://mashable.com/2011/06/09/user-registration-design/#view_as_one_page-gallery_box1461)
  for examples of beautiful, modern, minimalist registration pages.
