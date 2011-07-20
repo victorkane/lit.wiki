@@ -6,13 +6,21 @@ Go to [Implementation issue](/victorkane/lit/issues/6)
 
 **20 Jul 2011** Let's get the user CRUD going based on CouchDB, when ready hook into authentication (user.js) 
 
-Working with the CouchDB user database from the command line.
-
 See http://awebfactory.com.ar/node/467#couchdb and http://library.linode.com/databases/couchdb/ssh-tunnel for setting up the secure tunnel to manage your CouchDB instance from your desktop/laptop.
 
 * Run the perl script
   * `$ ./couchdb-tunnel.pl start`
 * Go to http://localhost:5984/_utils/
+
+Working with the CouchDB user database from the command line:
+
+* `$ curl http://127.0.0.1:5984/`
+  * `{"couchdb":"Welcome","version":"1.0.2"}`
+* `$ curl -X {method} http://127.0.0.1:5984/`
+  * This replaces the default `GET` method with the specified method
+* Create the lit_user database
+  * `$ curl -X PUT http://127.0.0.1:5984/lit_user`
+    * `{"ok":true}`
 
 ### Banner
 The home page banner alternates between several tag based options: 
