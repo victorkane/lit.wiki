@@ -23,6 +23,7 @@ Go to [Implementation issue](/victorkane/lit/issues/6)
 #### 5. Re-design user database and model to include profile fields (simple: First name, Last name, City, Country).
 #### 5. Hook up to user route mapping: edit profile.
 
+#### prior conversations
 **20 Jul 2011** Let's get the user CRUD going based on CouchDB, when ready hook into authentication (user.js) 
 
 See http://awebfactory.com.ar/node/467#couchdb and http://library.linode.com/databases/couchdb/ssh-tunnel for setting up the secure tunnel to manage your CouchDB instance from your desktop/laptop.
