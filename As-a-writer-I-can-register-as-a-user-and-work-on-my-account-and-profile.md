@@ -4,6 +4,25 @@ As a writer I can register as a user and work on my account and profile.
 ## Conversation
 Go to [Implementation issue](/victorkane/lit/issues/6)
 
+### Plan
+1. Create the CouchDB database with username, email, password design document.
+2. Create the user model. Test.
+3. Hook up to user route mapping: login, access to texts.
+4. Hook up to user route mapping: registration.
+5. Re-design user database and model to include profile fields (simple: First name, Last name, City, Country).
+5. Hook up to user route mapping: edit profile.
+
+### Implementation notes
+
+#### 1. Create the CouchDB database with username, email, password design document.
+
+
+#### 2. Create the user model. Test.
+#### 3. Hook up to user route mapping: login, access to texts.
+#### 4. Hook up to user route mapping: registration.
+#### 5. Re-design user database and model to include profile fields (simple: First name, Last name, City, Country).
+#### 5. Hook up to user route mapping: edit profile.
+
 **20 Jul 2011** Let's get the user CRUD going based on CouchDB, when ready hook into authentication (user.js) 
 
 See http://awebfactory.com.ar/node/467#couchdb and http://library.linode.com/databases/couchdb/ssh-tunnel for setting up the secure tunnel to manage your CouchDB instance from your desktop/laptop.
