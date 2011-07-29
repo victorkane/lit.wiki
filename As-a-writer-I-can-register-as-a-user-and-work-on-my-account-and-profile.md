@@ -34,6 +34,14 @@ Then, add a basic view so we can then query by keys and get expected results.
    }
 }
 ````
+Command-line test:
+
+````
+$ curl -X GET 'http://localhost:5984/lit-users/_design/default/_view/login?key="vk@hotmail.com"'
+{"total_rows":2,"offset":1,"rows":[
+{"id":"0cfa9dd585e0a275554c02e027001e2b","key":"vk@hotmail.com","value":"kane"}
+]}
+````
 
 #### 2. Create the user model. Test.
 #### 3. Hook up to user route mapping: login, access to texts.
