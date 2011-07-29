@@ -16,6 +16,24 @@ Go to [Implementation issue](/victorkane/lit/issues/6)
 
 #### 1. Create the CouchDB database with username, email, password design document.
 
+Creating the "CouchDB database" actually means to simply create the db, but to also version the design document, which contains all the views. Maybe there should be an admin function to view the current CouchDB design document.
+
+Then, add a basic view so we can then query by keys and get expected results.
+
+````javascript
+{
+   "_id": "_design/default",
+   "_rev": "1-1e0cdf5a80f0814e6d88ffd576fa7f42",
+   "language": "javascript",
+   "views": {
+       "login": {
+           "map": "function(doc) {
+             emit(doc.registration_email, doc.password);
+           }"
+       }
+   }
+}
+````
 
 #### 2. Create the user model. Test.
 #### 3. Hook up to user route mapping: login, access to texts.
