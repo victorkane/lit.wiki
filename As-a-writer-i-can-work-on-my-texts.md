@@ -4,6 +4,12 @@ As a writer i can work on my texts from my profile page once I am a registered u
 ## Conversation
 Go to [Implementation issue](/victorkane/lit/issues/7)
 
+### Current work
+
+#### Re-opened this user story in order to fully implement it. We need to completely refactor the text model along the clean lines of the user model, and persist texts by author in Couchdb.
+
+#### Then we can go back and finish #6 with full navigation as per [Getting started](/victorkane/lit/wiki/Getting-started).
+
 ### Initial implementation
 We are doing an initial version of this in the first sprint as the first user story to implement just to get the ball rolling on the texts since I need something going on in order to implement [[As a writer I can register as a user and work on my account and profile]].
 
