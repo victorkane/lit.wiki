@@ -52,9 +52,11 @@ Tested via console.log statements.
 
 Done for: [9a6ce52](https://github.com/victorkane/lit/commit/9a6ce527a924f12a59da12825527824184b34528)
 
-#### 4. Hook up to user route mapping: registration.
+#### 4. Hook up to user route mapping: **registration**.
 #### 5. Re-design user database and model to include profile fields (simple: First name, Last name, City, Country).
-#### 6. Hook up to user route mapping: edit profile.
+[postpone: too easy, also dependent on what we actually need later on]
+#### 6. Hook up to user route mapping: **edit profile**.
+
 
 #### prior conversations
 **20 Jul 2011** Let's get the user CRUD going based on CouchDB, when ready hook into authentication (user.js) 
