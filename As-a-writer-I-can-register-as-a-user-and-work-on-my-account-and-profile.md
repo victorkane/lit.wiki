@@ -53,6 +53,15 @@ Tested via console.log statements.
 Done for: [9a6ce52](https://github.com/victorkane/lit/commit/9a6ce527a924f12a59da12825527824184b34528)
 
 #### 4. Hook up to user route mapping: **registration**.
+
+** Work in progress **
+
+* Place link to registration (/register) on GET login page.
+* Implement registration form.
+* Implement user route for POST of the registration form.
+* Implement user model save method
+* Test!
+
 #### 5. Re-design user database and model to include profile fields (simple: First name, Last name, City, Country).
 [postpone: too easy, also dependent on what we actually need later on]
 #### 6. Hook up to user route mapping: **edit profile**.
