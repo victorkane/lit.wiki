@@ -55,7 +55,6 @@ Done for: [9a6ce52](https://github.com/victorkane/lit/commit/9a6ce527a924f12a59d
 #### 4. Hook up to user route mapping: **registration**.
 
 Done for [6e7d976](/victorkane/lit/commit/6e7d9761a4bc1cb807c293731afcf0b3187ebcd9)
-** Work in progress **
 
 * Place link to registration (/register) on GET login page.
 * Implement registration form.
@@ -66,7 +65,7 @@ Done for [6e7d976](/victorkane/lit/commit/6e7d9761a4bc1cb807c293731afcf0b3187ebc
 #### 5. Re-design user database and model to include profile fields (simple: First name, Last name, City, Country).
 [postpone: too easy, also dependent on what we actually need later on]
 #### 6. Hook up to user route mapping: **edit profile**.
-
+** Work in progress **
 
 #### prior conversations
 **20 Jul 2011** Let's get the user CRUD going based on CouchDB, when ready hook into authentication (user.js) 
