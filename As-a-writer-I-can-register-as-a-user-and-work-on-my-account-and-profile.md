@@ -28,7 +28,7 @@ Then, add a basic view so we can then query by keys and get expected results.
    "views": {
        "login": {
            "map": "function(doc) {
-             emit(doc.registration_email, doc.password);
+             emit(doc.registration_email, doc);
            }"
        }
    }
@@ -39,12 +39,19 @@ Command-line test:
 ````
 $ curl -X GET 'http://localhost:5984/lit-users/_design/default/_view/login?key="vk@hotmail.com"'
 {"total_rows":2,"offset":1,"rows":[
-{"id":"0cfa9dd585e0a275554c02e027001e2b","key":"vk@hotmail.com","value":"kane"}
+{"id":"0cfa9dd585e0a275554c02e027001e2b","key":"vk@hotmail.com","value":{"_id":"0cfa9dd585e0a275554c02e027001e2b","_rev":"2-f6492f83eee3134eebacff74df2e6d4a","registration_email":"vk@hotmail.com","first_name":"Victor","last_name
+":"Kane","password":"1234"}}
 ]}
 ````
 
 #### 2. Create the user model. Test.
+
+Tested via console.log statements.
+
 #### 3. Hook up to user route mapping: login, access to texts.
+
+Done for: [9a6ce52](https://github.com/victorkane/lit/commit/9a6ce527a924f12a59da12825527824184b34528)
+
 #### 4. Hook up to user route mapping: registration.
 #### 5. Re-design user database and model to include profile fields (simple: First name, Last name, City, Country).
 #### 5. Hook up to user route mapping: edit profile.
