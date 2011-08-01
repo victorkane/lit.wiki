@@ -2,11 +2,18 @@
 As a writer i can work on my texts from my profile page once I am a registered user and logged in after having verified email address.
 
 ## Conversation
-Go to [Implementation issue](/victorkane/lit/issues/7)
+Go to [Implementation issue #7](/victorkane/lit/issues/7)
 
 ### Current work
 
-#### Re-opened this user story in order to fully implement it. We need to completely refactor the text model along the clean lines of the user model, and persist texts by author in Couchdb.
+#### Re-opened this user story in order to fully implement it. 
+
+<s>We need to completely refactor the text model along the clean lines of the user model, and persist texts by author in Couchdb.</s>
+
+Actually it's the other way around, the fake data store Text prototype is much cleaner than User.
+
+* Created database `lit_texts`
+* Edited text model to implement save
 
 #### Then we can go back and finish #6 with full navigation as per [Getting started](/victorkane/lit/wiki/Getting-started).
 
