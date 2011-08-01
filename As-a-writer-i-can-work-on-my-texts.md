@@ -26,7 +26,9 @@ Actually it's the other way around, the fake data store Text prototype is much c
            "reduce": "_count"
        }
 ````
+
 So we can query the views by key in the following design document:
+
 ````
 {
    "_id": "_design/default",
