@@ -18,6 +18,32 @@ Actually it's the other way around, the fake data store Text prototype is much c
 * Implement `/text/:text with view 
 * Implement `/text/:text/edit
 
+`/textview` up till now requires getCount() and getTexts. Count could be the following:
+
+````
+ "count": {
+           "map": "function(doc) {\n  emit(doc.author, 1);\n}",
+           "reduce": "_count"
+       }
+````
+So we can query the views by key in the following design document:
+````
+{
+   "_id": "_design/default",
+   "_rev": "4-52ca664ce3ae66003cb8c74388d7c7db",
+   "language": "javascript",
+   "views": {
+       "count": {
+           "map": "function(doc) {\n  emit(doc.author, 1);\n}",
+           "reduce": "_count"
+       },
+       "byAuthor": {
+           "map": "function(doc) {\n  emit(doc.author, doc);\n}"
+       }
+   }
+}
+```` 
+
 #### Then we can go back and finish #6 with full navigation as per [Getting started](/victorkane/lit/wiki/Getting-started).
 
 ### Initial implementation
