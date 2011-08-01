@@ -12,8 +12,11 @@ Go to [Implementation issue #7](/victorkane/lit/issues/7)
 
 Actually it's the other way around, the fake data store Text prototype is much cleaner than User.
 
-* Created database `lit_texts`
-* Edited text model to implement save
+* [done] Created database `lit_texts` (should I just have had a single database for this application?)
+* [done] Edited text model to implement save
+* Implement `/textview` with a view by author
+* Implement `/text/:text with view 
+* Implement `/text/:text/edit
 
 #### Then we can go back and finish #6 with full navigation as per [Getting started](/victorkane/lit/wiki/Getting-started).
 
