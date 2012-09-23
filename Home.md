@@ -4,6 +4,8 @@
 
 Tracking now on [Pivotal Tracker public project](https://www.pivotaltracker.com/projects/648835). 
 
+<hr>
+
 <small>Note: Click below for docs used for old v0.4.9 branch></small>
 
 * *<small>[GitHub Issue Tracking](/victorkane/lit/issues?direction=desc&page=1&sort=created&state=closed)*</small>
