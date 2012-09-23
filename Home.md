@@ -6,6 +6,6 @@
 
 Issue Tracking now on [Pivotal Tracker public project](https://www.pivotaltracker.com/projects/648835). 
 
-<small>*Note: [Click here for GitHub Issue Tracking used for v0.4.9](/victorkane/lit/issues)*</small>
+<small>*Note: [Click here for GitHub Issue Tracking used for old v0.4.9 branch](/victorkane/lit/issues)*</small>
 
 [[Architecture Document]]
