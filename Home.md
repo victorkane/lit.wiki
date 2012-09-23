@@ -2,7 +2,7 @@
 
 ### Literary workshop app based on [node.js](https://github.com/joyent/node)
 
-Tracking now on [Pivotal Tracker public project](https://www.pivotaltracker.com/projects/648835). 
+Project tracking docs now on [Pivotal Tracker public project](https://www.pivotaltracker.com/projects/648835). 
 
 <hr>
 
