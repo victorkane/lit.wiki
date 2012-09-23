@@ -4,7 +4,7 @@
 
 Project tracking docs now on [Pivotal Tracker public project](https://www.pivotaltracker.com/projects/648835). 
 
-<hr>
+---
 
 <small>Note: Click below for docs used for old v0.4.9 branch></small>
 
