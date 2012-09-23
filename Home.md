@@ -2,4 +2,8 @@
 
 ### Literary workshop app based on [node.js](https://github.com/joyent/node)
 
-[[lit v0.4.9]]
+[[User Stories]]
+
+[Issue Tracking](/victorkane/lit/issues)
+
+[[Architecture Document]]
