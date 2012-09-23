@@ -1,6 +1,6 @@
 ## lit
 
-### Literary workshop app based on [node.js](https://github.com/joyent/node)
+### Literary workshop app based on [node.js](https://github.com/joyent/node), Express.js, Backbone.js, MongoDB (mongoose), and some other good stuff: an architecture culled from Mark Bates' book [Programming in Coffeescript](https://github.com/markbates/Programming-In-CoffeeScript).
 
 Project tracking docs now on [Pivotal Tracker public project](https://www.pivotaltracker.com/projects/648835). 
 
