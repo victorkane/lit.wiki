@@ -1,15 +1,12 @@
 ## lit
 
-### Literary workshop app 
+### Literary workshop app
 
-Based on [node.js](https://github.com/joyent/node), Express.js, Backbone.js, MongoDB (mongoose), and some other good stuff: an architecture culled from Mark Bates' book [Programming in Coffeescript](https://github.com/markbates/Programming-In-CoffeeScript).
+An online listerary workshop based on a custom MEAN stack architecture:
 
-Project tracking docs now on [Pivotal Tracker public project](https://www.pivotaltracker.com/projects/648835). 
+* MongoDB
+* ExpressJS
+* AngularJS
+* NodeJS
 
----
-
-<small>Note: Click below for docs used for old v0.4.9 branch></small>
-
-* *<small>[GitHub Issue Tracking](/victorkane/lit/issues?direction=desc&page=1&sort=created&state=closed)*</small>
-* *<small>[[User Stories]]</small>*
-* *<small>[[Architecture Document]]</small>
+Project tracking docs now on [Trello KanBan Board](https://trello.com/b/yZXlZJCj).
